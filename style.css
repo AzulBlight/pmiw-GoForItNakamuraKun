@@ -1,0 +1,230 @@
+
+/* =================================
+   ESTILO GENERAL
+   ================================= */
+
+/* Configuración básica de toda la página */
+body {
+  margin: 0;
+  background-color: white;
+    background-image: url("img/fondo.jpg");
+    background-repeat: repeat;
+    background-position: top left;
+    background-size: 969px 540px;
+    font-family: Arial, sans-serif;
+}
+
+
+h1, h2, h3 {
+  
+  font-family: 'Press Start 2P', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+ color: #0B1E30;
+}
+
+
+/* /////////////////////////
+  // BARRA DE NAVEGACIÓN //
+ ///////////////////////// */
+
+/* Fondo gris de la barra superior */
+.navegacion {
+    background-color: #1A5083;
+    padding: 0;
+    text-align: center;
+}
+
+/* Apariencia de los enlaces del menú */
+.navegacion a {
+    color: #FFFFFF;
+    font-size: 22px;
+    padding: 10px 25px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+/* Color especial del botón Juego */
+.navegacion .boton-juego {
+    background-color: #2975C2;
+    color: white;
+}
+
+/* Color al pasar el mouse por cualquier botón */
+.navegacion a:hover {
+    background-color: #4DA6FF;
+    color: white;
+}
+
+
+/* =================================
+   PORTADA
+   ================================= */
+
+/* Espacio que ocupa la presentación */
+.portada {
+    text-align: center;
+    padding: 15px;
+}
+
+/* Título principal */
+.titulo-principal {
+  font-size: 90px;
+    -webkit-text-stroke: 5px #1930E0;
+}
+
+.titulo-principal span:first-child {
+    color: #F28DE8;
+}
+
+.titulo-principal span:last-child {
+    color: #E4EB0F;
+}
+
+
+/* =================================
+   PERSONAJES
+   ================================= */
+
+/* Coloca los personajes uno a cada lado */
+.personajes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+
+.personaje img {
+    width: 350px;
+    height: auto;
+}
+
+
+/* =================================
+   SEPARADORES
+   ================================= */
+
+/* Líneas rojas entre las secciones */
+.separador {
+    height: 4px;
+    background-color: #1A5083;
+    width: 100%;
+}
+
+
+/* =================================
+   SECCIÓN DEL JUEGO
+   ================================= */
+
+#juego {
+    padding: 65px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Título */
+#juego h2 {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+/* Marco del videojuego */
+#juego iframe {
+    width: 820px;
+    height: 420px;
+    border: none;
+    display: block;
+    margin: 0 auto;
+}
+
+/* =================================
+   TARJETAS DE DESARROLLO
+   ================================= */
+
+/* Diseño de las tarjetas Idea, Programación y Arte */
+.columna-tematica {
+    background-color: #E1FA3E;
+}
+
+.columna-programacion {
+    background-color: #3EFADE;
+}
+
+.columna-arte {
+    background-color: #3EEAFA;
+}
+
+.columna-sprites {
+    background-color: #E3FDFF;
+}
+
+/* Estilos compartidos */
+.columna-tematica,
+.columna-programacion,
+.columna-arte,
+.columna-sprites {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Sprites */
+.sprite {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+/* =================================
+   CRÉDITOS
+   ================================= */
+
+/* Sección final de la página */
+.creditos {
+    text-align: center;
+    padding: 40px 0 70px;
+}
+
+/* Título de los créditos */
+.creditos h2 {
+    font-size: 23px;
+    margin-bottom: 65px;
+}
+
+/* Texto de los créditos */
+.creditos p {
+    font-size: 19px;
+}
+
+
+/* =================================
+   ADAPTACIÓN A CELULARES
+   ================================= */
+
+/* Estos cambios se aplican cuando la pantalla
+   tiene un ancho menor a 576 píxeles */
+@media (max-width: 576px) {
+
+    .navbar a {
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    .titulo {
+        font-size: 28px;
+    }
+
+    .juego {
+        height: 220px;
+    }
+
+    .personaje {
+        width: 95px;
+    }
+}
+
+
+

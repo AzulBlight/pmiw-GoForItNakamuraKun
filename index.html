@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Go for it, Nakamura-kun!!</title>
+    <!-- Conecta el archivo CSS -->
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=2">
+  
+    
+     <!-- Fuente Pixel -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">  
+
+</head>
+
+<body>
+
+    <!-- MENU SUPERIOR -->
+    <nav class="navegacion">
+        <div class="container justify-content-center">
+
+            <a href="#desarrollo">Desarrollo</a>
+
+            <a href="#juego" class="boton-juego">Juego</a>
+
+            <a href="#creditos">Créditos</a>
+
+        </div>
+    </nav>
+
+
+    <!-- PORTADA -->
+    <header class="portada">
+
+        <h1 class="titulo-principal">
+            <span>GO FOR IT,</span><br>
+            <span>NAKAMURA-KUN!!</span>
+        </h1>
+
+        <!-- Personajes de la historia -->
+        <div class="personajes">
+
+            <div class="personaje">
+                <p>Nakamura</p>
+                <img src="img/Nakamura.png" >
+            </div>
+
+            <div class="personaje">
+                <p>Hirose</p>
+                <img src="img/Hirose.png" >
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <div class="separador"></div>
+
+
+    <!-- SECCION DEL VIDEOJUEGO -->
+
+<section id="juego" class="container py-5">
+
+    <h2>¡JUGÁ CON NAKAMURA!</h2>
+
+    <iframe src="game/index.html"
+            width="820"
+            height="420">
+    </iframe>
+
+</section>
+
+
+    <div class="separador"></div>
+
+
+    <!-- SECCION DE DESARROLLO -->
+    <section id="desarrollo" class="container py-4">
+    
+<div class="container">
+    <div class="row g-3">
+
+        <div class="col-md-4 columna-tematica">
+            <h2>Temática</h2>
+            <p>
+                Go for It, Nakamura-kun! es una serie de anime de comedia romántica. La historia sigue a Nakamura, un estudiante de 16 años extremadamente tímido e introvertido que está perdidamente enamorado de su compañero de clase, Hirose.
+            </p>
+        </div>
+
+        <div class="col-md-4 columna-programacion">
+            <h2>Programación</h2>
+            <p>
+                El videojuego se dividio en dos, lo visual como animaciones y la programacion base del juego como tal para acelerar la produccion sin quedarnos estancadas si una se atrasaba.
+            </p>
+        </div>
+
+        <div class="col-md-4 columna-arte">
+            <h2>Arte</h2>
+            <p>
+                Tanto en el videojuego como en la novela grafica no todo esta hecho a mano, algunos sprites son propios, algunos fondos son sacados de artistas en internet y lo demas fue generado con IA en busca de poder concentrarnos plenamente en la programacion. 
+                <!-- :'C -->
+            </p>
+        </div>
+      </div>
+    </div>
+
+
+        <!-- Segunda fila: sprites -->
+    <div class="row g-3 mt-3">
+
+        <div class="col-md-4 columna-sprites">
+            <img src="img/Cframe1.png" class="sprite">
+        </div>
+
+        <div class="col-md-4 columna-sprites">
+            <img src="img/Cframe2.png" class="sprite">
+        </div>
+
+        <div class="col-md-4 columna-sprites">
+            <img src="img/Cframe3.png" class="sprite">
+        </div>
+
+    </div>
+
+
+    </section>
+
+
+    <div class="separador"></div>
+
+
+    <!-- CREDITOS -->
+    <footer id="creditos" class="creditos">
+
+        <div class="container">
+
+            <h2>Créditos de la página</h2>
+
+            <p>
+                Arte: Go For It, Nakamura-kun!! Opening | "Shunpatsuteki ni Koi Shiyо̄"<br>
+                Modificaciones para la pagina de Azul Ojeda<br>
+                Programacion: Azul Ojeda
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Script de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
